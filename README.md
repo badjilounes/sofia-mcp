@@ -1,5 +1,7 @@
 # Sofia MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-badjilounes-sofia-mcp-6bf5ee9e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-badjilounes-sofia-mcp-6bf5ee9e)
+
 Connect an AI assistant to [Sofia](https://www.sofia-post.com/en/ai-agents) to draft social posts, choose media, schedule publication and check how posts performed.
 
 Sofia hosts the server at **https://mcp.sofia-post.com** using Streamable HTTP. This repository contains the public registry manifest and client configuration. The service runs on Sofia's infrastructure. There is no local server package to install.
